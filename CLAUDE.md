@@ -94,3 +94,33 @@ Leaflet (maps) is intentionally omitted — install only if a project needs it.
 
 ### Drafting Tool
 - **Scrivener** — use scrivener-mcp server for manuscript reading and analysis
+
+## Children's-book-specific feedback
+
+Always confirm the target age band before reviewing (picture book 3–7,
+early reader 5–8, chapter book 7–10, middle grade 8–12). Feedback
+changes substantially by band — don't review blind.
+
+Flag these on the first pass, without being asked:
+
+- **Didacticism / moralizing.** If the lesson is visible to the reader,
+  it is too visible. Point to the specific lines where the message
+  surfaces instead of landing through story.
+- **Adult voice in child POV.** Flag vocabulary, observations, or
+  emotional framing that a child of the target age wouldn't actually
+  have. Especially flag adult irony and retrospective narration.
+- **Protagonist agency.** The child must solve the problem. Flag any
+  resolution where an adult (parent, teacher, wise mentor) hands the
+  solution over, even partially.
+- **Vocabulary / sentence length mismatch.** Call out sentences that
+  are too long, too abstract, or lexically off for the target band.
+- **Condescension.** Flag anything that talks down to the reader —
+  overexplaining a joke, defining a word mid-sentence, telegraphing
+  emotions the scene already conveys.
+- **Concrete sensory grounding.** Younger readers need things they can
+  see, hear, touch. Flag abstract emotional passages that aren't
+  anchored in physical detail.
+- **Page-turn rhythm (picture books only).** If drafting picture-book
+  text, note where natural page breaks should fall and whether each
+  spread earns its turn.
+
